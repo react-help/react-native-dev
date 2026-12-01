@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-23T23:53:48.633Z",
+  "generatedAt": "2026-12-01T02:03:06.527Z",
   "latest": "0.88",
   "upcoming": {
     "minor": "0.89",
-    "version": "0.89.0-rc.3",
+    "version": "0.89.0-rc.4",
     "expected": "2026-12-07",
     "source": "https://reactnative.dev/releases"
   },
