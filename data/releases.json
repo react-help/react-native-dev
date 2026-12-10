@@ -1,14 +1,83 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T01:59:45.541Z",
-  "latest": "0.88",
+  "generatedAt": "2026-12-10T03:01:46.460Z",
+  "latest": "0.89",
   "upcoming": {
-    "minor": "0.89",
-    "version": "0.89.0-rc.5",
-    "expected": "2026-12-07",
+    "minor": "0.90",
+    "version": null,
+    "expected": "2027-02-08",
     "source": "https://reactnative.dev/releases"
   },
   "minors": [
+    {
+      "minor": "0.89",
+      "latest": "0.89.0",
+      "firstReleased": "2026-12-09",
+      "latestReleased": "2026-12-09",
+      "react": {
+        "value": "^19.3.0",
+        "source": "https://cdn.jsdelivr.net/npm/react-native@0.89.0/package.json"
+      },
+      "hermes": {
+        "default": true,
+        "label": "V1 default",
+        "engine": null,
+        "compiler": "260318099.0.9",
+        "source": "https://reactnative.dev/blog/2026/02/11/react-native-0.84#hermes-v1-as-default"
+      },
+      "support": {
+        "status": "active",
+        "source": "https://reactnative.dev/releases",
+        "history": [
+          {
+            "status": "active",
+            "since": "2026-12-09",
+            "estimated": true
+          }
+        ]
+      },
+      "blog": "https://reactnative.dev/blog/2026/12/09/react-native-0.89",
+      "releaseNotes": "https://github.com/react/react-native/releases/tag/v0.89.0",
+      "toolchain": {
+        "compileSdk": {
+          "value": 37,
+          "source": "https://cdn.jsdelivr.net/npm/@react-native-community/template@0.89.0/template/android/build.gradle"
+        },
+        "gradle": {
+          "value": "9.4.1",
+          "source": "https://cdn.jsdelivr.net/npm/@react-native-community/template@0.89.0/template/android/gradle/wrapper/gradle-wrapper.properties"
+        },
+        "ios": {
+          "value": "15.1",
+          "source": "https://cdn.jsdelivr.net/npm/react-native@0.89.0/scripts/cocoapods/helpers.rb"
+        },
+        "jdk": {
+          "value": "17",
+          "source": "https://github.com/reactwg/react-native-releases/blob/main/docs/support.md#external-dependencies-supported"
+        },
+        "minSdk": {
+          "value": 24,
+          "source": "https://cdn.jsdelivr.net/npm/@react-native-community/template@0.89.0/template/android/build.gradle"
+        },
+        "node": {
+          "value": "^22.13.0 || ^24.3.0 || >= 26.0.0",
+          "source": "https://cdn.jsdelivr.net/npm/react-native@0.89.0/package.json"
+        },
+        "nodeDocumented": {
+          "value": "22.13.0",
+          "source": "https://github.com/reactwg/react-native-releases/blob/main/docs/support.md#external-dependencies-supported"
+        },
+        "targetSdk": {
+          "value": 37,
+          "source": "https://cdn.jsdelivr.net/npm/@react-native-community/template@0.89.0/template/android/build.gradle"
+        },
+        "xcode": {
+          "value": "26.0",
+          "source": "https://github.com/reactwg/react-native-releases/blob/main/docs/support.md#external-dependencies-supported"
+        }
+      },
+      "toolchainFrom": "0.89.0"
+    },
     {
       "minor": "0.88",
       "latest": "0.88.2",
@@ -95,13 +164,17 @@
         "source": "https://reactnative.dev/blog/2026/02/11/react-native-0.84#hermes-v1-as-default"
       },
       "support": {
-        "status": "active",
+        "status": "end-of-cycle",
         "source": "https://reactnative.dev/releases",
         "history": [
           {
             "status": "active",
             "since": "2026-08-11",
             "estimated": true
+          },
+          {
+            "status": "end-of-cycle",
+            "since": "2026-12-10"
           }
         ]
       },
@@ -164,7 +237,7 @@
         "source": "https://reactnative.dev/blog/2026/02/11/react-native-0.84#hermes-v1-as-default"
       },
       "support": {
-        "status": "end-of-cycle",
+        "status": "unsupported",
         "source": "https://reactnative.dev/releases",
         "history": [
           {
@@ -175,6 +248,10 @@
           {
             "status": "end-of-cycle",
             "since": "2026-10-29"
+          },
+          {
+            "status": "unsupported",
+            "since": "2026-12-10"
           }
         ]
       },
@@ -2143,6 +2220,16 @@
     }
   ],
   "expo": [
+    {
+      "sdk": 59,
+      "latest": "59.0.0",
+      "released": "2026-12-09",
+      "reactNative": "0.89.0",
+      "minor": "0.89",
+      "prerelease": false,
+      "source": "https://cdn.jsdelivr.net/npm/expo@59.0.0/bundledNativeModules.json",
+      "releaseNotes": null
+    },
     {
       "sdk": 58,
       "latest": "58.0.26",
