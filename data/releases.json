@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T05:57:03.053Z",
+  "generatedAt": "2026-12-17T05:52:19.038Z",
   "latest": "0.89",
   "upcoming": {
     "minor": "0.90",
@@ -2222,12 +2222,12 @@
   "expo": [
     {
       "sdk": 59,
-      "latest": "59.0.2",
+      "latest": "59.0.3",
       "released": "2026-12-09",
       "reactNative": "0.89.1",
       "minor": "0.89",
       "prerelease": false,
-      "source": "https://cdn.jsdelivr.net/npm/expo@59.0.2/bundledNativeModules.json",
+      "source": "https://cdn.jsdelivr.net/npm/expo@59.0.3/bundledNativeModules.json",
       "releaseNotes": null
     },
     {
