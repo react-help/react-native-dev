@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T06:00:22.042Z",
+  "generatedAt": "2026-12-26T17:40:25.418Z",
   "latest": "0.89",
   "upcoming": {
     "minor": "0.90",
@@ -105,7 +105,7 @@
           }
         ]
       },
-      "blog": "https://reactnative.dev/blog/2026/10/19/react-native-0.88",
+      "blog": "https://reactnative.dev/blog/2026/10/16/react-native-0.88",
       "releaseNotes": "https://github.com/react/react-native/releases/tag/v0.88.0",
       "toolchain": {
         "compileSdk": {
